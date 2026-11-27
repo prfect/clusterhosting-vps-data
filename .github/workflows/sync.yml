@@ -1,0 +1,38 @@
+name: Sync public VPS catalogue
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-catalogue-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate and synchronize
+        run: |
+          node test.mjs
+          node sync.mjs
+      - name: Commit generated public files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data REPORT.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update VPS catalogue snapshot"
+            git push
+          fi

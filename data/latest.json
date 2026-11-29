@@ -2,8 +2,8 @@
   "schema_version": 1,
   "provider": "ClusterHosting",
   "source": "https://clusterhosting.cloud/api/vps-feed",
-  "observed_at": "2026-11-28T12:00:35.460Z",
-  "stock_checked_at": "2026-11-28T12:00:35.460Z",
+  "observed_at": "2026-11-29T12:14:33.077Z",
+  "stock_checked_at": "2026-11-29T12:14:33.077Z",
   "stock_response_valid": true,
   "plans": [
     {
@@ -34,7 +34,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -62,9 +62,9 @@
       "ipv4_count": 1,
       "price": 3.49,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -92,9 +92,9 @@
       "ipv4_count": 1,
       "price": 5.99,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -124,7 +124,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -152,9 +152,9 @@
       "ipv4_count": 1,
       "price": 8.45,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -182,9 +182,9 @@
       "ipv4_count": 1,
       "price": 9.45,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -212,9 +212,9 @@
       "ipv4_count": 1,
       "price": 12.95,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -244,7 +244,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -272,9 +272,9 @@
       "ipv4_count": 1,
       "price": 12.95,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -302,9 +302,9 @@
       "ipv4_count": 1,
       "price": 24.95,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -334,7 +334,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     },
     {
       "provider": "ClusterHosting",
@@ -362,9 +362,9 @@
       "ipv4_count": 1,
       "price": 39.95,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-11-28T12:00:35.460Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-11-29T12:14:33.077Z"
     }
   ]
 }

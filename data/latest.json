@@ -2,8 +2,8 @@
   "schema_version": 1,
   "provider": "ClusterHosting",
   "source": "https://clusterhosting.cloud/api/vps-feed",
-  "observed_at": "2026-12-04T04:35:48.295Z",
-  "stock_checked_at": "2026-12-04T04:35:48.295Z",
+  "observed_at": "2026-12-05T12:17:52.643Z",
+  "stock_checked_at": "2026-12-05T12:17:52.643Z",
   "stock_response_valid": true,
   "plans": [
     {
@@ -32,9 +32,9 @@
       "ipv4_count": 1,
       "price": 3.45,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -62,9 +62,9 @@
       "ipv4_count": 1,
       "price": 3.49,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -92,9 +92,9 @@
       "ipv4_count": 1,
       "price": 5.99,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -124,7 +124,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -152,9 +152,9 @@
       "ipv4_count": 1,
       "price": 8.45,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -184,7 +184,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -214,7 +214,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -242,9 +242,9 @@
       "ipv4_count": 1,
       "price": 12.95,
       "billing_days": 30,
-      "availability": "backorder",
+      "availability": "soldout",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -274,7 +274,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -304,7 +304,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -332,9 +332,9 @@
       "ipv4_count": 1,
       "price": 29.95,
       "billing_days": 30,
-      "availability": "backorder",
+      "availability": "soldout",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     },
     {
       "provider": "ClusterHosting",
@@ -364,7 +364,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-04T04:35:48.295Z"
+      "stock_checked_at": "2026-12-05T12:17:52.643Z"
     }
   ]
 }

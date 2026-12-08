@@ -2,8 +2,8 @@
   "schema_version": 1,
   "provider": "ClusterHosting",
   "source": "https://clusterhosting.cloud/api/vps-feed",
-  "observed_at": "2026-12-07T13:52:40.947Z",
-  "stock_checked_at": "2026-12-07T13:52:40.947Z",
+  "observed_at": "2026-12-08T14:41:44.916Z",
+  "stock_checked_at": "2026-12-08T14:41:44.916Z",
   "stock_response_valid": true,
   "plans": [
     {
@@ -32,9 +32,9 @@
       "ipv4_count": 1,
       "price": 3.45,
       "billing_days": 30,
-      "availability": "available",
-      "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "availability": "backorder",
+      "in_stock": false,
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -64,7 +64,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -94,7 +94,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -124,7 +124,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -154,7 +154,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -184,7 +184,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -214,7 +214,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -244,7 +244,7 @@
       "billing_days": 30,
       "availability": "soldout",
       "in_stock": false,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -274,7 +274,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -304,7 +304,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -334,7 +334,7 @@
       "billing_days": 30,
       "availability": "soldout",
       "in_stock": false,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     },
     {
       "provider": "ClusterHosting",
@@ -364,7 +364,7 @@
       "billing_days": 30,
       "availability": "available",
       "in_stock": true,
-      "stock_checked_at": "2026-12-07T13:52:40.947Z"
+      "stock_checked_at": "2026-12-08T14:41:44.916Z"
     }
   ]
 }

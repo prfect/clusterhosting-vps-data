@@ -2,8 +2,8 @@
 
 Provider-published data, not an independent market comparison.
 
-Catalogue observed: 2026-12-09T17:02:51.472Z (UTC). Stock is a point-in-time observation, not a reservation or guarantee.
-Stock checked: 2026-12-09T17:02:51.472Z. For current availability, use the [live feed](https://clusterhosting.cloud/api/vps-feed).
+Catalogue observed: 2026-12-10T18:36:29.032Z (UTC). Stock is a point-in-time observation, not a reservation or guarantee.
+Stock checked: 2026-12-10T18:36:29.032Z. For current availability, use the [live feed](https://clusterhosting.cloud/api/vps-feed).
 
 Prices are base VPS prices in EUR per prepaid 30-day period. Confirm final costs and terms at checkout.
 

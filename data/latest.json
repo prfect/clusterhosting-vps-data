@@ -2,8 +2,8 @@
   "schema_version": 1,
   "provider": "ClusterHosting",
   "source": "https://clusterhosting.cloud/api/vps-feed",
-  "observed_at": "2026-12-10T18:36:29.032Z",
-  "stock_checked_at": "2026-12-10T18:36:29.032Z",
+  "observed_at": "2026-12-11T19:52:46.656Z",
+  "stock_checked_at": "2026-12-11T19:52:46.656Z",
   "stock_response_valid": true,
   "plans": [
     {
@@ -32,9 +32,9 @@
       "ipv4_count": 1,
       "price": 3.45,
       "billing_days": 30,
-      "availability": "backorder",
-      "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "availability": "available",
+      "in_stock": true,
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -60,41 +60,11 @@
       "storage_gb": 40,
       "traffic_tb_per_30_days": 5,
       "ipv4_count": 1,
-      "price": 3.49,
+      "price": 3.79,
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
-    },
-    {
-      "provider": "ClusterHosting",
-      "id": "core-launch",
-      "name": "Core Launch",
-      "family": "Core VPS",
-      "product_type": "VPS",
-      "virtualization": "KVM",
-      "country_code": "DE",
-      "city": "Frankfurt",
-      "datacenter": "Cogent DC",
-      "cpu_model": "Intel Xeon E5-2697 v2",
-      "ram_type": "DDR3 ECC",
-      "storage_type": "RAID1 NVMe",
-      "uplink": "1 Gbit",
-      "ipv6_prefix": "/64",
-      "currency": "EUR",
-      "price_scope": "base_vps",
-      "product_url": "https://clusterhosting.cloud/core-vps/core-launch/",
-      "order_url": "https://panel.clusterhosting.cloud/order/016bc69f-7b0d-423d-9e0c-7f55a5f0fafb",
-      "vcpu": 2,
-      "ram_gb": 8,
-      "storage_gb": 50,
-      "traffic_tb_per_30_days": 10,
-      "ipv4_count": 1,
-      "price": 5.99,
-      "billing_days": 30,
-      "availability": "backorder",
-      "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -122,9 +92,39 @@
       "ipv4_count": 1,
       "price": 6.45,
       "billing_days": 30,
+      "availability": "available",
+      "in_stock": true,
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
+    },
+    {
+      "provider": "ClusterHosting",
+      "id": "core-launch",
+      "name": "Core Launch",
+      "family": "Core VPS",
+      "product_type": "VPS",
+      "virtualization": "KVM",
+      "country_code": "DE",
+      "city": "Frankfurt",
+      "datacenter": "Cogent DC",
+      "cpu_model": "Intel Xeon E5-2697 v2",
+      "ram_type": "DDR3 ECC",
+      "storage_type": "RAID1 NVMe",
+      "uplink": "1 Gbit",
+      "ipv6_prefix": "/64",
+      "currency": "EUR",
+      "price_scope": "base_vps",
+      "product_url": "https://clusterhosting.cloud/core-vps/core-launch/",
+      "order_url": "https://panel.clusterhosting.cloud/order/016bc69f-7b0d-423d-9e0c-7f55a5f0fafb",
+      "vcpu": 2,
+      "ram_gb": 8,
+      "storage_gb": 50,
+      "traffic_tb_per_30_days": 10,
+      "ipv4_count": 1,
+      "price": 6.49,
+      "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -154,7 +154,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -184,7 +184,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -214,7 +214,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -244,7 +244,7 @@
       "billing_days": 30,
       "availability": "soldout",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -274,7 +274,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -304,7 +304,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -334,7 +334,7 @@
       "billing_days": 30,
       "availability": "soldout",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     },
     {
       "provider": "ClusterHosting",
@@ -364,7 +364,7 @@
       "billing_days": 30,
       "availability": "backorder",
       "in_stock": false,
-      "stock_checked_at": "2026-12-10T18:36:29.032Z"
+      "stock_checked_at": "2026-12-11T19:52:46.656Z"
     }
   ]
 }

@@ -2,8 +2,8 @@
 
 Provider-published data, not an independent market comparison.
 
-Catalogue observed: 2026-12-21T10:55:30.280Z (UTC). Stock is a point-in-time observation, not a reservation or guarantee.
-Stock checked: 2026-12-21T10:55:30.280Z. For current availability, use the [live feed](https://clusterhosting.cloud/api/vps-feed).
+Catalogue observed: 2026-12-22T10:31:32.859Z (UTC). Stock is a point-in-time observation, not a reservation or guarantee.
+Stock checked: 2026-12-22T10:31:32.859Z. For current availability, use the [live feed](https://clusterhosting.cloud/api/vps-feed).
 
 Prices are base VPS prices in EUR per prepaid 30-day period. Confirm final costs and terms at checkout.
 
@@ -23,7 +23,7 @@ Ratios compare advertised resource allocations only; they do not measure perform
 | [Core Start](https://clusterhosting.cloud/core-vps/core-start/) | Intel Xeon E5-2697 v2 | 1 | 6 | 40 | 5 | 3.79 | soldout |
 | [Ryzen Plus](https://clusterhosting.cloud/ryzen-vps/ryzen-plus/) | AMD Ryzen 9 5950X | 1 | 4 | 25 | 10 | 6.45 | backorder |
 | [Core Launch](https://clusterhosting.cloud/core-vps/core-launch/) | Intel Xeon E5-2697 v2 | 2 | 8 | 50 | 10 | 6.49 | soldout |
-| [Xeon Core](https://clusterhosting.cloud/xeon-vps/xeon-core/) | Intel Xeon E5-2697 v2 | 4 | 8 | 50 | 10 | 8.45 | backorder |
+| [Xeon Core](https://clusterhosting.cloud/xeon-vps/xeon-core/) | Intel Xeon E5-2697 v2 | 4 | 8 | 50 | 10 | 8.45 | available |
 | [Core Plus](https://clusterhosting.cloud/core-vps/core-plus/) | Intel Xeon E5-2697 v2 | 4 | 16 | 150 | 20 | 9.45 | soldout |
 | [Core Pro](https://clusterhosting.cloud/core-vps/core-pro/) | Intel Xeon E5-2697 v2 | 6 | 24 | 200 | 25 | 12.95 | soldout |
 | [Ryzen Pro](https://clusterhosting.cloud/ryzen-vps/ryzen-pro/) | AMD Ryzen 9 5950X | 3 | 12 | 75 | 25 | 12.95 | soldout |
